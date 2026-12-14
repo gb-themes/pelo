@@ -2,6 +2,16 @@
 
 Notable changes to Pelo. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.3.1
+
+Fixes for what the benchmarks of the first public release found.
+
+- The dark feature band also carries a plain background colour: it is painted with `border-image`, which contrast checkers do not read, so they reported light text on the page colour
+- The top bar's "Log in" button and the sample logo names are a shade darker (4.4:1 before, now above 4.5:1)
+- Green and red status colours are deeper, so success and error text, badges, buttons and progress bars pass AA contrast (the brighter Bootstrap defaults gave 2.8:1 to 4.4:1)
+- Carousel dots sit 12px apart, which gives each one the room a touch target needs
+- Components: the hidden loading skeleton no longer repeats `aria-hidden`
+
 ## 0.3.0
 
 - **Breaking, new look:** Pelo now stands apart from the other themes.

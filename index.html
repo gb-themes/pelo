@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<!-- Generated from pelo/src by build.mjs: edit the source, not this file -->
+<html lang="en" data-gb-demo data-gb-consent data-gb-direction="p" data-gb-currency="EUR" data-gb-locale="de-DE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap 6 theme for product sites · Pelo</title>
+  <link rel="alternate" type="application/rss+xml" title="Pelo blog" href="feed.xml">
+  <meta name="description" content="Pelo is a free Bootstrap 6 theme for product sites: features, pricing with FAQ, blog and contact pages, in light and dark, with ten AA-checked colour presets.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pelo">
+  <meta property="og:title" content="Bootstrap 6 theme for product sites · Pelo">
+  <meta property="og:description" content="Pelo is a free Bootstrap 6 theme for product sites: features, pricing with FAQ, blog and contact pages, in light and dark, with ten AA-checked colour presets.">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#2c3a4a">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/exo-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/gb-base.css">
+  <link rel="stylesheet" href="assets/css/pelo.css">
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Apply the saved colour mode and preset before first paint (no flash); no saved choice = Auto, which follows the device -->
+  <meta name="gb-presets" content="Teal|Forest|Plum|Graphite|Berry|Ocean|Indigo|Rust|Moss|Wine">
+  <script>try { const d = document.documentElement, m = localStorage.getItem('gb-mode'), p = localStorage.getItem('gb-preset'); if (m) d.dataset.bsTheme = m; if (p) d.dataset.gbPreset = p; if (p === 'custom') Object.entries(JSON.parse(localStorage.getItem('gb-preset-vars')) ?? {}).forEach(([k, v]) => d.style.setProperty(k, v)); } catch {}</script>
+</head>
+<body>
+  <a class="visually-hidden-focusable gb-skip" href="#main">Skip to content</a>
+  <div class="gb-modes" role="group" aria-label="Colour mode">
+    <button type="button" data-gb-mode="light" aria-pressed="false" title="Light"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3"/><path d="M8 1v2M8 13v2M1 8h2M13 8h2M3 3l1.4 1.4M11.6 11.6 13 13M3 13l1.4-1.4M11.6 4.4 13 3"/></svg><span class="visually-hidden">Light</span></button>
+    <button type="button" data-gb-mode="dark" aria-pressed="false" title="Dark"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 10A6 6 0 0 1 6 2.5 6 6 0 1 0 13.5 10z"/></svg><span class="visually-hidden">Dark</span></button>
+    <button type="button" data-gb-mode="auto" aria-pressed="false" title="Auto: follow the device"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M8 2a6 6 0 0 1 0 12z" class="fill"/></svg><span class="visually-hidden">Auto</span></button>
+  </div>
+  <div class="gb-top">
+    <div class="container gb-utility">
+    <button type="button" class="gb-utility-link" data-bs-toggle="dialog" data-bs-target="#loginDialog">Log in</button>
+    </div>
+  </div>
+  <header class="gb-head">
+    <nav class="container d-flex align-items-center justify-content-between gap-5" aria-label="Main">
+      <a class="gb-brand" href="index.html" aria-label="Pelo home"><svg viewBox="0 0 116 40" width="116" height="40" aria-hidden="true">
+        <svg x="0" y="2" width="36" height="36" viewBox="0 0 40 40" stroke="none"><rect class="gb-brand-mark" x="2" y="2" width="36" height="36" rx="10"/><path class="gb-brand-hill" d="M10.5 28C10.5 16.5 16.5 10.5 28 10.5z"/><path class="gb-brand-hill" d="M12 29.5C23.5 29.5 29.5 23.5 29.5 12z"/></svg>
+        <text x="46" y="29" font-family="Avenir Next, Avenir, Segoe UI, Helvetica Neue, sans-serif" font-size="26" font-weight="500" letter-spacing=".5">pelo</text>
+      </svg></a>
+      <ul class="nav gb-topnav d-none lg:d-flex">
+        <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="app.html">App</a></li>
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+      <form class="gb-search d-none md:d-flex" role="search" action="search.html">
+        <label class="visually-hidden" for="hq">Search</label>
+        <input class="form-control" id="hq" name="q" type="search" placeholder="Search…">
+        <button class="gb-search-go" type="submit" aria-label="Search"><svg width="14" height="14" aria-hidden="true"><use href="assets/icons/sprite.svg#i-search"/></svg></button>
+      </form>
+      <button class="btn-icon gb-btn-dark lg:d-none" type="button" data-bs-toggle="drawer" data-bs-target="#navDrawer" aria-controls="navDrawer" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <dialog class="drawer drawer-end" id="navDrawer" aria-labelledby="navDrawerLabel">
+        <div class="drawer-header">
+          <h2 class="drawer-title h5" id="navDrawerLabel">Menu</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+        <div class="drawer-body">
+          <ul class="nav flex-column gb-mainnav" data-gb-close>
+            <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="app.html">App</a></li>
+        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="components.html">Components</a></li>
+        <li class="nav-item"><a class="nav-link" href="brand.html">Brand</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="archive.html">Archive</a></li>
+        <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+          </ul>
+        </div>
+      </dialog>
+    </nav>
+  </header>
+  <div class="gb-subnav d-none md:d-block">
+    <ul class="container nav justify-content-center gap-6 py-3">
+      <li class="nav-item"><a class="nav-link" href="components.html">Components</a></li>
+        <li class="nav-item"><a class="nav-link" href="brand.html">Brand</a></li>
+        <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+        <li class="nav-item"><a class="nav-link" href="archive.html">Archive</a></li>
+        <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link" href="register.html">Register</a></li>
+    </ul>
+  </div>
+
+  <main class="container py-8" id="main">
+    <h1 class="visually-hidden">Pelo, a Bootstrap 6 theme for products</h1>
+    <section class="gb-hero" aria-roledescription="carousel" aria-label="Highlights">
+      <div class="carousel" id="showcase">
+        <div class="carousel-inner">
+          <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Plain to read<br>clear to use</p>
+              <p class="gb-hero-lead">Pelo keeps pages light and open, so features, prices and help stay easy to find.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-target"/></svg></span><p><b>Calm layout</b><br>Wide margins and quiet colours give every block room.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#boxes">See the blocks</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/pelo-plain.jpg" width="480" height="300" alt="" fetchpriority="high">
+          </div>
+          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Ten colour<br>presets</p>
+              <p class="gb-hero-lead">Each preset is checked for WCAG AA contrast in light and dark mode.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-pen"/></svg></span><p><b>Your colours</b><br>Or pick any colour: the customizer makes it a full preset.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#presets">Try the presets</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/pelo-presets.jpg" width="480" height="300" alt="" loading="lazy">
+          </div>
+          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Day and<br>night</p>
+              <p class="gb-hero-lead">Light, dark or automatic: Pelo follows the device, or your own choice.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-chart"/></svg></span><p><b>One small font</b><br>Titles use Exo, a single 22 kB file served with the theme.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#type">Read the type</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/pelo-daynight.jpg" width="480" height="300" alt="" loading="lazy">
+          </div>
+        </div>
+        <div class="gb-showcase-nav">
+          <button class="gb-arrow" type="button" data-bs-target="#showcase" data-bs-slide="prev" aria-label="Previous slide"><span class="carousel-icon-prev" aria-hidden="true"></span></button>
+          <button class="gb-arrow" type="button" data-bs-target="#showcase" data-bs-slide="next" aria-label="Next slide"><span class="carousel-icon-next" aria-hidden="true"></span></button>
+          <div class="carousel-indicators">
+            <button type="button" class="active" data-bs-target="#showcase" data-bs-slide-to="0" aria-label="Slide 1" aria-current="true"></button>
+            <button type="button" data-bs-target="#showcase" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#showcase" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="gb-section-title"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-target"/></svg></span>Pelo keeps your team on track</h2>
+    <p class="gb-lead">Plan work, share files and see progress in one place. Set up in minutes, free for 30 days.</p>
+    <ul class="gb-chips" aria-label="Jump to">
+      <li><a href="blog.html" aria-current="true">Latest</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="app.html">App</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="blog.html">Blog</a></li>
+    </ul>
+    <ul class="gb-mosaic">
+      <li>
+        <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-pilot.jpg" srcset="assets/images/photos/blog-pilot-640.jpg 640w, assets/images/photos/blog-pilot.jpg 800w" sizes="(width < 36rem) calc(100vw - 2rem), 22rem" alt="" width="800" height="400" loading="lazy"></a>
+        <h3><a href="article.html">Growing a launch from a small pilot</a></h3>
+        <p class="gb-meta"><span>By Asha N.</span><time datetime="2026-12-08">8 Dec 2026</time></p>
+        <p>Test with a handful of customers first: a pilot turns guesses into facts before the big day.</p>
+        <ul class="gb-tagrow" aria-label="Filed under"><li><a href="categories.html">Strategy</a></li></ul>
+      </li>
+      <li>
+        <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-fair.jpg" srcset="assets/images/photos/blog-fair-640.jpg 640w, assets/images/photos/blog-fair.jpg 800w" sizes="(width < 36rem) calc(100vw - 2rem), 22rem" alt="" width="800" height="400" loading="lazy"></a>
+        <h3><a href="article.html">Setting up shop: our first trade fair</a></h3>
+        <p class="gb-meta"><span>By Ravi K.</span><time datetime="2026-11-29">29 Nov 2026</time></p>
+        <p>Twelve demos, one checklist and a shared calendar kept the stand calm for the team and for visitors.</p>
+        <ul class="gb-tagrow" aria-label="Filed under"><li><a href="categories.html">Planning</a></li></ul>
+      </li>
+      <li>
+        <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-meeting.jpg" srcset="assets/images/photos/blog-meeting-640.jpg 640w, assets/images/photos/blog-meeting.jpg 800w" sizes="(width < 36rem) calc(100vw - 2rem), 22rem" alt="" width="800" height="400" loading="lazy"></a>
+        <h3><a href="article.html">Ten habits of meetings that end on time</a></h3>
+        <p class="gb-meta"><span>By Mia L.</span><time datetime="2026-11-17">17 Nov 2026</time></p>
+        <p>A clear goal, a short agenda and a named owner for each next step make meetings worth having.</p>
+        <ul class="gb-tagrow" aria-label="Filed under"><li><a href="categories.html">Guides</a></li></ul>
+      </li>
+    </ul>
+    <a class="btn gb-btn-accent gb-more" href="blog.html">All posts</a>
+
+    <section class="gb-band-dark" aria-labelledby="overview">
+      <h2 class="gb-section-title" id="overview"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-mega"/></svg></span>Why <b>Pelo</b></h2>
+      <ul class="gb-feature-grid list-unstyled mb-0">
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-target"/></svg></span><div><h3>Focused</h3><p class="mb-0">One clear job per block, so each page is easy to scan.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-pen"/></svg></span><div><h3>Yours to edit</h3><p class="mb-0">Colours, fonts and corners live in one custom.css file.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-chart"/></svg></span><div><h3>Light</h3><p class="mb-0">Bootstrap 6 and one small font file: nothing else to download.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-map"/></svg></span><div><h3>Accessible</h3><p class="mb-0">AA contrast, visible focus and full keyboard use.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-mega"/></svg></span><div><h3>Feedback states</h3><p class="mb-0">Errors, loading and inline editing, styled alike.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-data"/></svg></span><div><h3>Built to release</h3><p class="mb-0">Each theme ships as one self-contained zip.</p></div></li>
+      </ul>
+    </section>
+
+    <div class="row g-6 mt-6">
+      <div class="col-12 lg:col-8">
+        <h2 class="gb-ruled" id="customers">Loved by small teams</h2>
+        <p class="gb-small">Three reasons teams stay, in their words and ours.</p>
+        <section class="gb-tabs" aria-labelledby="customers">
+          <ul class="nav nav-tabs" role="tablist">
+            <li class="nav-item" role="none"><button class="nav-link active" id="ht1" data-bs-toggle="tab" data-bs-target="#hp1" type="button" role="tab" aria-controls="hp1" aria-selected="true">Customers</button></li>
+            <li class="nav-item" role="none"><button class="nav-link" id="ht2" data-bs-toggle="tab" data-bs-target="#hp2" type="button" role="tab" aria-controls="hp2" aria-selected="false">Getting started</button></li>
+            <li class="nav-item" role="none"><button class="nav-link" id="ht3" data-bs-toggle="tab" data-bs-target="#hp3" type="button" role="tab" aria-controls="hp3" aria-selected="false">Support</button></li>
+          </ul>
+          <div class="tab-content">
+            <div class="tab-pane fade show active" id="hp1" role="tabpanel" aria-labelledby="ht1" tabindex="0">
+              <blockquote class="gb-quote-block mt-0"><p>We dropped three tools for one. Monday meetings now take ten minutes.</p><footer>Asha N., operations lead</footer></blockquote>
+              <blockquote class="gb-quote-block mb-5"><p>Our new starters find everything on day one, without asking.</p><footer>Femi T., studio manager</footer></blockquote>
+              <a class="btn gb-btn-dark" href="pricing.html">See pricing</a>
+            </div>
+            <div class="tab-pane fade" id="hp2" role="tabpanel" aria-labelledby="ht2" tabindex="0">
+              <ol class="mb-5">
+                <li><b>Sign up.</b> An email address is enough; no card for the first 30 days.</li>
+                <li><b>Invite your team.</b> Send one link, or add people by name.</li>
+                <li><b>Add the first project.</b> Start from a blank board or one of six templates.</li>
+              </ol>
+              <a class="btn gb-btn-dark" href="register.html">Create an account</a>
+            </div>
+            <div class="tab-pane fade" id="hp3" role="tabpanel" aria-labelledby="ht3" tabindex="0">
+              <p>Write to us from inside the app or by email. We answer within one working day, in plain words, and stay on the thread until it is solved.</p>
+              <a class="btn gb-btn-light" href="contact.html">Contact support</a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="col-12 lg:col-4" aria-label="Questions">
+        <h2 class="gb-ruled">Good to know</h2>
+        <div class="accordion">
+            <details class="accordion-item" name="home" open><summary class="accordion-header">Is there a free trial?<svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="accordion-body">Yes: 30 days with every feature, and no card needed to start.</div></details>
+            <details class="accordion-item" name="home"><summary class="accordion-header">Can I bring my data?<svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="accordion-body">Yes. Import tasks from a spreadsheet, and files by drag and drop.</div></details>
+            <details class="accordion-item" name="home"><summary class="accordion-header">Does it work on a phone?<svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></summary><div class="accordion-body">Yes: the <a href="app.html">app</a> has the same boards, files and threads.</div></details>
+        </div>
+      </aside>
+    </div>
+
+    <section class="gb-logos" id="blocks" aria-labelledby="logos-title">
+      <h2 id="logos-title">Teams using Pelo</h2>
+      <ul>
+        <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-map"/></svg>Tide</li>
+        <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-target"/></svg>Fjord</li>
+        <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-data"/></svg>Quill</li>
+        <li>Lantern</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="gb-bandfoot mt-8">
+    <div class="container">
+      <div class="row g-6 py-8">
+        <div class="col-12 md:col-4" id="help">
+          <h2>Inside <b>Pelo</b></h2>
+          <ul><li><a href="components.html#boxes">Features</a></li><li><a href="components.html#type">Typography</a></li><li><a href="components.html#boxes">Block variations</a></li><li><a href="components.html#presets">Colour presets</a></li><li><a href="components.html#states">Feedback states</a></li></ul>
+          <h2 class="mt-5">The <b>company</b></h2>
+          <ul><li><a href="about.html">About</a></li><li><a href="team.html">Team</a></li><li><a href="products.html">Products</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div class="col-12 md:col-4">
+          <h2>Get in <b>touch</b></h2>
+          <ul class="gb-contact">
+            <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-phone"/></svg><span>+49 30 0000 0000<br><small>Mon–Fri, 9–17</small></span></li>
+            <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-map"/></svg><span>Pelo HQ<br><small>1 Example Road, Sample Town</small></span></li>
+            <li><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"/></svg><a href="mailto:hello@example.com">hello@example.com</a></li>
+          </ul>
+        </div>
+        <div class="col-12 md:col-4">
+          <h2>From the <b>blog</b></h2>
+          <p>Want to hear first about new looks and blocks? Our monthly note is short, friendly and free.</p>
+          <a class="btn gb-btn-accent" href="newsletter.html">Subscribe</a>
+          <div class="gb-round mt-5"><a href="feed.xml" aria-label="RSS feed"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-rss"/></svg></a><a href="https://www.linkedin.com/" aria-label="LinkedIn" rel="noopener"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-in"/></svg></a><a href="contact.html" aria-label="Contact form"><svg aria-hidden="true"><use href="assets/icons/sprite.svg#i-at"/></svg></a></div>
+        </div>
+      </div>
+    </div>
+    <div class="gb-foot-low" id="layout">
+      <div class="container d-flex flex-wrap align-items-center justify-content-between gap-4 py-5">
+        <p class="gb-credit mb-0">Pelo theme by Ganesh Butcha · free and open source (MIT) · <a href="https://github.com/gb-themes/pelo" rel="noopener">Source on GitHub</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="cookies.html">Cookies</a> · <button type="button" class="gb-linklike" data-gb-consent-open>Cookie settings</button></p>
+        <ul class="gb-slashnav"><li><a href="components.html">Components</a></li><li><a href="components.html#type">Typography</a></li><li><a href="components.html#states">States</a></li></ul>
+        <a class="btn gb-btn-top" href="#main">Back to top <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14"><path d="M4 10l4-4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+      </div>
+    </div>
+  </footer>
+  <dialog class="dialog gb-login-dialog" id="loginDialog" aria-labelledby="loginDialogLabel">
+    <form class="gb-panel gb-box4 m-0" method="dialog" data-bs-validate novalidate>
+      <button type="button" class="gb-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+      <h2 class="gb-block-title" id="loginDialogLabel">Account <b>login</b></h2>
+      <div class="form-field"><div class="form-floating"><label for="dlgUser">Username</label><input type="text" placeholder=" " class="form-control" id="dlgUser" autocomplete="username" required aria-describedby="dlgUserErr"></div><div class="invalid-feedback" id="dlgUserErr">Enter your username.</div></div>
+      <div class="form-field"><div class="form-floating"><label for="dlgPass">Password</label><input placeholder=" " class="form-control" id="dlgPass" type="password" autocomplete="current-password" required aria-describedby="dlgPassErr"></div><div class="invalid-feedback" id="dlgPassErr">Enter your password.</div></div>
+      <div class="form-field"><input type="checkbox" class="check" id="dlgKeep"><label class="gb-small" for="dlgKeep">Remember me</label></div>
+      <button class="btn gb-btn-dark" type="submit">Log in</button>
+      <ul class="list-unstyled gb-small mt-5 mb-0 d-grid gap-2"><li><a href="register.html">Create an account</a></li><li><a href="remind.html">Forgot your username?</a></li><li><a href="reset.html">Forgot your password?</a></li></ul>
+    </form>
+  </dialog>
+
+  <script type="module" src="assets/vendor/bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/gb-ui.js" defer></script>
+  <script src="assets/js/gb-consent.js" defer></script>
+  <script src="assets/js/gb-mode.js" defer></script>
+  <script src="assets/js/gb-preset.js" defer></script>
+  <script src="assets/js/gb-validate.js" defer></script>
+  <script src="assets/js/gb-inline.js" defer></script>
+  <script src="assets/js/gb-customizer.js" defer></script>
+</body>
+</html>

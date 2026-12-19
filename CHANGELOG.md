@@ -2,6 +2,10 @@
 
 Notable changes to Pelo. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.3.3
+
+- README: points to Pelo Admin, the admin theme in the same look
+
 ## 0.3.2
 
 - Components: five example blocks without a title are plain `div`s instead of `section`s, which clears the HTML checker's "Section lacks heading" warnings

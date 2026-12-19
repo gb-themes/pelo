@@ -4,6 +4,8 @@ A free Bootstrap 6 theme for product sites. Features, products, pricing with FAQ
 
 **[See the live demo](https://gb-themes.github.io/pelo/)** · [Download the latest release](https://github.com/gb-themes/pelo/releases/latest)
 
+For the back office behind the site there is [Pelo Admin](https://github.com/gb-themes/pelo-admin) in the same look ([demo](https://gb-themes.github.io/pelo-admin/)).
+
 ## What you get
 
 - 28 ready pages: home, products, pricing, app, blog, article, team, about, contact, newsletter, search, archive, profile, sign-in and password pages, legal pages, a brand page and a 404
